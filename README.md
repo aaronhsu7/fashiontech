@@ -1,1 +1,179 @@
-# fashiontech
+# fashiontech# FashionTech
+
+> A retailer-agnostic virtual fitting platform combining dimensional accuracy with visual realism.
+
+FashionTech helps online shoppers make informed clothing purchasing decisions by combining personalized body measurements, photographs, and garment specifications to provide size recommendations and interactive 3D virtual try-on experiences.
+
+## Project Status
+
+**Current Phase:** Research & Technical Feasibility  
+**Requirements Version:** BRD v0.2  
+**Development Stage:** Pre-MVP
+
+## Project Objectives
+
+- Improve clothing size selection accuracy.
+- Increase consumer confidence in online purchasing decisions.
+- Reduce fit-related product returns.
+- Enable reusable digital body profiles across retailers.
+- Provide measurement-aware virtual clothing visualization.
+
+## MVP Scope
+
+The initial MVP will focus on **regular-fit, short-sleeve crew-neck T-shirts** through a responsive web application.
+
+### Core Features
+
+- [ ] User body measurement collection
+- [ ] Personalized 3D body model generation
+- [ ] Reusable user body profiles
+- [ ] Retailer product URL ingestion
+- [ ] Garment specification extraction
+- [ ] Manual garment measurement entry
+- [ ] Personalized size recommendations
+- [ ] Measurement-aware virtual try-on
+- [ ] Interactive 360° visualization
+- [ ] Side-by-side size comparisons
+- [ ] Retailer product redirection
+
+### Out of Scope for MVP
+
+- Photorealistic facial reconstruction
+- Universal retailer compatibility
+- Advanced fabric physics simulation
+- Multiple garment categories
+- Layered clothing visualization
+- Integrated checkout
+- Native mobile applications
+- Social features
+
+## Core Principles
+
+### Dimensional Accuracy
+
+Body and garment measurements should remain consistent with their physical dimensions throughout the fitting process.
+
+### Visual Realism
+
+Generated visualizations should represent garment appearance, proportions, coverage, and approximate drape while clearly identifying estimated characteristics.
+
+### Measurement Transparency
+
+Measurements must be distinguishable by their source and reliability.
+
+- **Verified** — Measurements confirmed through a reliable source.
+- **Derived** — Measurements calculated from existing data.
+- **Estimated** — Measurements inferred through models or assumptions.
+
+### Independent Fit Calculation
+
+Fit recommendations must be calculated independently of visual generation to prevent visual inaccuracies from influencing sizing decisions.
+
+### Retailer Independence
+
+The architecture should support the incremental integration of additional retailers without requiring fundamental changes to the fitting system.
+
+## Proposed Repository Structure
+
+| Directory | Description |
+|-----------|-------------|
+| `docs/` | Business requirements, technical documentation, architecture, and project planning |
+| `src/` | Application source code and production-ready components |
+| `experiments/` | Research, proof-of-concepts, model evaluations, and technical feasibility testing |
+| `assets/` | Reusable images, 3D models, textures, and design resources |
+| `tests/` | Unit, integration, and end-to-end tests |
+| `README.md` | Project overview and development guidance |
+| `.gitignore` | Version control exclusion rules |
+
+### Experiments
+
+The `experiments/` directory provides an isolated environment for evaluating technical approaches before production integration.
+
+| Directory | Research Focus |
+|-----------|----------------|
+| `experiments/body_measurement/` | Body measurement estimation and validation |
+| `experiments/3d_reconstruction/` | Personalized 3D avatar generation |
+| `experiments/garment_extraction/` | Retailer product data extraction |
+| `experiments/virtual_tryon/` | Virtual clothing visualization |
+| `experiments/fit_prediction/` | Sizing algorithms and dimensional comparisons |
+| `experiments/fabric_simulation/` | Garment deformation and draping feasibility |
+
+Each experiment should document the following:
+
+- Objective
+- Hypothesis
+- Dependencies
+- Input data
+- Methodology
+- Evaluation metrics
+- Results
+- Limitations
+- Conclusions and recommendations
+
+### Assets
+
+The `assets/` directory contains reusable, non-sensitive resources used throughout development and experimentation.
+
+| Directory | Contents |
+|-----------|----------|
+| `assets/images/` | Sample garment and synthetic body images |
+| `assets/models/` | 3D meshes and avatar templates |
+| `assets/textures/` | Fabric textures and material maps |
+| `assets/branding/` | Logos, icons, and brand resources |
+| `assets/references/` | Design references and measurement guides |
+
+Large datasets, model weights, and sensitive user information should be stored separately from version control.
+
+## High-Level System Workflow
+
+1. **Body Profile Creation**
+   - Collect user measurements and photographs.
+   - Validate and normalize measurement units.
+
+2. **Body Model Generation**
+   - Generate a personalized 3D avatar.
+   - Allow users to review and correct their measurements.
+
+3. **Garment Data Acquisition**
+   - Import a supported retailer product URL.
+   - Extract available garment specifications.
+   - Allow manual entry of missing measurements.
+
+4. **Fit Analysis**
+   - Compare body and garment dimensions.
+   - Account for user fit preferences.
+   - Generate size recommendations and fit warnings.
+
+5. **Virtual Try-On**
+   - Apply the selected garment to the personalized avatar.
+   - Visualize garment dimensions, coverage, and approximate drape.
+
+6. **Size Comparison**
+   - Maintain a consistent body model across garment sizes.
+   - Support rotation, zoom, and side-by-side comparisons.
+
+7. **Purchase Decision**
+   - Redirect the user to the original retailer.
+
+## Technology Stack
+
+Technology selections are pending technical feasibility validation.
+
+## Getting Started
+
+Development environment setup instructions will be added once the initial technology stack and application architecture are finalized.
+
+## Documentation
+
+| Document | Purpose | Status |
+|----------|---------|--------|
+| Business Requirements Document (BRD v0.2) | Business objectives, requirements, and MVP scope | Draft |
+| Technical Requirements Document (TRD) | Technical specifications and constraints | Planned |
+| System Architecture Document | Infrastructure and component design | Planned |
+| API Documentation | Service interfaces and contracts | Planned |
+| Research & Experimentation Log | Technical findings and evaluation results | Planned |
+| Product Roadmap | Development milestones and priorities | Proposed |
+
+---
+
+**FashionTech** — Measurement-aware virtual fitting for online apparel shopping.

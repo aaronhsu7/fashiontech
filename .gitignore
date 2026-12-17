@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials
+*.pem
+*.key
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# JavaScript
+node_modules/
+.next/
+dist/
+build/
+
+# Machine learning weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Private user data
+data/private/
+uploads/
+assets/private/
+personal_photos/
+
+# Generated artifacts
+outputs/
+renders/
+checkpoints/
+
+# Logs
+*.log

@@ -1,0 +1,9 @@
+[project]
+name="exp-002-body-generation"
+version="0.1.0"
+requires-python="==3.12.*"
+dependencies=["anny==0.6.2","torch","numpy","trimesh","viser==1.1.1","psutil"]
+[dependency-groups]
+dev=["pytest"]
+[tool.pytest.ini_options]
+pythonpath=["."]

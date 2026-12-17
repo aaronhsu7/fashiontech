@@ -1,4 +1,46 @@
-# fashiontech# FashionTech
+# FashionTech
+
+## Run the fitting room demo
+
+If both services are already running, [open the fitting room](http://127.0.0.1:3000).
+
+**First-time setup · macOS or Linux**
+
+Start with Python 3.12 with `venv` support or [uv](https://docs.astral.sh/uv/). Open the `fashiontech` folder in VS Code and run this from the repository root:
+
+```sh
+./setup.sh
+```
+
+The script creates two isolated environments. Python dependencies go in `src/backend/.venv`. Node.js 24 and npm go in `src/frontend/.nodeenv`, with application packages in `src/frontend/node_modules`. If uv is missing, setup installs it locally. No global Node.js or npm installation is needed.
+
+Skip setup on later launches unless dependencies change. Stop both services before rerunning setup because `npm ci` replaces `node_modules`.
+
+**Start the demo** in two terminals, each starting at the repository root.
+
+**1. Start the backend in Terminal 1**
+
+```sh
+cd src/backend
+source .venv/bin/activate
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --no-access-log
+```
+
+Wait for [the API health check](http://127.0.0.1:8000/api/health) to show `ready`. The first launch builds Anny’s local model cache.
+
+**2. Start the frontend in Terminal 2**
+
+```sh
+cd src/frontend
+source .nodeenv/bin/activate
+npm run dev
+```
+
+**3. Open [http://127.0.0.1:3000](http://127.0.0.1:3000)** in a WebGL 2 browser. Keep both terminals running. Press Control+C in each to stop.
+
+Close the terminals to leave the environments, or run `deactivate` in the backend terminal and `deactivate_node` in the frontend terminal.
+
+---
 
 > A retailer-agnostic virtual fitting platform combining dimensional accuracy with visual realism.
 

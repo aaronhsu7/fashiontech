@@ -1,6 +1,6 @@
 # Business requirements
 
-**VERSION 0.2     /     PROPOSED MVP**
+**BRD v0.2     /     PROPOSED MVP**
 
 # **1\. Problem statement**
 

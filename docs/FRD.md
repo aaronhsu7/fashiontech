@@ -1,4 +1,4 @@
-**FASHIONTECH     /     FRD 0.1     •     REVIEW DRAFT**
+**FASHIONTECH     /     FRD v0.1     •     REVIEW DRAFT**
 
 # **Functional requirements**
 

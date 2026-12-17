@@ -1,0 +1,12 @@
+[project]
+name = "exp-001-mesh-measurement"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+dependencies = ["numpy>=2.2,<3", "trimesh>=4.6,<5"]
+
+[dependency-groups]
+dev = ["pytest>=8.3,<10"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

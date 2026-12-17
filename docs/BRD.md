@@ -24,7 +24,7 @@ The proposed first release is a responsive web app for regular-fit, short-sleeve
 
 | Included in the first release | Deferred |
 | :---- | :---- |
-| **Reusable body profiles and a 3D avatar** | Photorealistic facial reconstruction |
+| **Reusable body profiles and a 3D avatar with photorealistic facial reconstruction for personalized try-on** | — |
 | **Supported retailer URLs and manual entry** | Universal retailer support |
 | **Size recommendations and comparisons** | Other garments and layered outfits |
 | **360° viewing and approximate drape** | Advanced fabric simulation |
@@ -34,7 +34,7 @@ The proposed first release is a responsive web app for regular-fit, short-sleeve
 
 **6.1    Create a body profile**
 
-Enter measurements in metric or imperial units with visual guidance. The profile supports height, optional weight, shoulder width, chest, waist, hips, arm length, torso length and inseam. Add a front-facing full-body photo for avatar personalization. Save, edit or delete the profile.
+Enter measurements in metric or imperial units with visual guidance. The profile supports height, optional weight, shoulder width, chest, waist, hips, arm length, torso length and inseam. Numerical comparisons work without photos. For personalized try-on, give separate consent for facial modeling and provide a front-facing full-body photo and any additional images needed for facial reconstruction. Save, edit or delete the profile.
 
 **6.2    Review the body model**
 
@@ -82,7 +82,7 @@ Must items define the proposed release. Should items are desirable if feasible. 
 | **BR-10** | Compare available sizes on the same body model. | Must |
 | **BR-11** | Protect photos and personal measurements. | Must |
 | **BR-12** | Link to the original retailer product page. | Must |
-| **BR-13** | Generate a photorealistic likeness. | Must |
+| **BR-13** | Require a shopper-approved photorealistic facial likeness for personalized try-on. | Must |
 | **BR-14** | Simulate advanced fabric behavior. | Future |
 | **BR-15** | Expand garment categories and retailer coverage. | Future |
 

@@ -43,3 +43,53 @@ checkpoints/
 
 # Logs
 *.log
+# Additional Python environments and caches
+env/
+ENV/
+.venv-*/
+*.pyo
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.ipynb_checkpoints/
+
+# Local credentials
+.envrc
+.aws/
+secrets/
+secrets.json
+credentials/
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Operating system metadata
+._*
+Thumbs.db
+Desktop.ini
+
+# Model weights and exports
+weights/
+*.onnx
+*.h5
+*.keras
+*.gguf
+*.weights
+pytorch_model*.bin
+
+# Local datasets and personal inputs or derived assets
+data/
+datasets/
+user_data/
+user_photos/
+body_measurements/
+face_scans/
+private/
+
+# Generated experiment files
+experiments/**/results/
+experiments/**/runs/
+experiments/**/artifacts/
+experiments/**/output/

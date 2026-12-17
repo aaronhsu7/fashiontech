@@ -8,7 +8,7 @@ A shopper should be able to answer two questions before leaving for the retailer
 # **Scope and priorities**
 
 The proposed web MVP covers one regular-fit, short-sleeve crew-neck T-shirt at a time. The shopper creates a profile, confirms garment data, reviews fit, compares sizes in 3D and returns to the retailer.  
-F-02 through F-13 describe required MVP behavior unless marked otherwise. F-01 proposes an account flow. Decisions D1–D6 remain open. This FRD elevates BR-13 from Should to Must for personalized try-on. The shopper must recognize their own photorealistic face on the 3D body. Advanced fabric physics and broader catalog support are deferred (BR-14 and BR-15).
+F-02 through F-13 describe required MVP behavior unless marked otherwise. F-01 proposes an account flow. Decisions D1–D6 remain open. The [BRD](BRD.md) lists BR-13 as Must for personalized try-on. The shopper must recognize their own photorealistic face on the 3D body. Advanced fabric physics and broader catalog support are deferred (BR-14 and BR-15).
 
 # **When results are available**
 

@@ -7,7 +7,7 @@ FashionTech helps online shoppers make informed clothing purchasing decisions by
 ## Project Status
 
 **Current Phase:** Research & Technical Feasibility  
-**Requirements Version:** BRD v0.2  
+**Requirements versions** — [BRD v0.2](docs/BRD.md) and [FRD v0.1](docs/FRD.md)
 **Development Stage:** Pre-MVP
 
 ## Project Objectives
@@ -26,6 +26,7 @@ The initial MVP will focus on **regular-fit, short-sleeve crew-neck T-shirts** t
 
 - [ ] User body measurement collection
 - [ ] Personalized 3D body model generation
+- [ ] Photorealistic facial reconstruction and shopper approval for personalized try-on
 - [ ] Reusable user body profiles
 - [ ] Retailer product URL ingestion
 - [ ] Garment specification extraction
@@ -38,7 +39,6 @@ The initial MVP will focus on **regular-fit, short-sleeve crew-neck T-shirts** t
 
 ### Out of Scope for MVP
 
-- Photorealistic facial reconstruction
 - Universal retailer compatibility
 - Advanced fabric physics simulation
 - Multiple garment categories
@@ -127,12 +127,12 @@ Large datasets, model weights, and sensitive user information should be stored s
 ## High-Level System Workflow
 
 1. **Body Profile Creation**
-   - Collect user measurements and photographs.
+   - Collect measurements with consent. Numerical comparisons work without photos. For personalized try-on, obtain separate consent for facial modeling and collect the required photos.
    - Validate and normalize measurement units.
 
 2. **Body Model Generation**
    - Generate a personalized 3D avatar.
-   - Allow users to review and correct their measurements.
+   - Allow users to review and correct their measurements. Require approval of the facial likeness before personalized try-on.
 
 3. **Garment Data Acquisition**
    - Import a supported retailer product URL.
@@ -167,7 +167,8 @@ Development environment setup instructions will be added once the initial techno
 
 | Document | Purpose | Status |
 |----------|---------|--------|
-| Business Requirements Document (BRD v0.2) | Business objectives, requirements, and MVP scope | Draft |
+| [Business Requirements Document (BRD v0.2)](docs/BRD.md) | Business objectives, requirements, and MVP scope | Draft |
+| [Functional Requirements Document (FRD v0.1)](docs/FRD.md) | Functional requirements and acceptance criteria | Review draft |
 | Technical Requirements Document (TRD) | Technical specifications and constraints | Planned |
 | System Architecture Document | Infrastructure and component design | Planned |
 | API Documentation | Service interfaces and contracts | Planned |

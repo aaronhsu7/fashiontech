@@ -48,7 +48,7 @@ printf '\n[1/2] Installing backend dependencies…\n'
 (
   cd src/frontend
   source .nodeenv/bin/activate
-  [[ "$(command -v node)" == "$PWD/.nodeenv/bin/node" && "$(command -v npm)" == "$PWD/.nodeenv/bin/npm" ]] ||
+  [[ "$(command -v node)" -ef .nodeenv/bin/node && "$(command -v npm)" -ef .nodeenv/bin/npm ]] ||
     fail "Could not activate the local Node.js environment."
   npm ci --include=dev
 )
